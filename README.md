@@ -235,6 +235,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter issues or have questions:
 
-- Check the [Issues](https://github.com/parabuzzle/sora2-video-generation/issues) page
+- Check the [Issues](https://github.com/Talent-King/sora2-video-generation/issues) page
 - Read the [CONTRIBUTING.md](CONTRIBUTING.md) guide
 - Review the OpenAI [Sora 2 documentation](https://platform.openai.com/docs/guides/video-generation)
